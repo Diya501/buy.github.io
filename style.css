@@ -1,0 +1,295 @@
+.icons{
+  display:flex;
+  align-items: center;
+  gap:15px;
+}
+.icons input{
+  border: 1px solid#ddd;
+  border-radius: 20px;
+  padding:5px 15px;
+  outline:none;
+}
+.icons i{
+  font-size: 18px;
+  cursor:pointer;
+  color:#555;
+}
+h1{
+  color:blue;
+}
+button{
+background-color: aquamarine;
+}
+header{
+  background-color:whitesmoke;
+color:beige
+padding: 20px 0;
+text-align:center;
+}
+nav{
+  margin-top:10px;
+}
+nav a {
+  color:white
+  text-decoraction:none;
+  padding:10px 15px;
+  font-size:18px;
+}
+nav a :hover{
+  background-color: #555;
+  color:#29a19c
+}
+.icons{
+  display :flex;
+  align-items: center;
+  gap:15px;
+  outline:none;
+}
+
+body{background:rgb(230, 219, 226);
+  color:#333;
+  }
+.hero{
+  display:flex;
+  align-items: center;
+  justify-content:space-between ;
+  padding:60px 80px;
+  background:#642648
+}
+
+.hero{
+  display :flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:60px 80px;
+  background: #da9dc6;
+
+}
+.categories{
+  display:flex;
+  justify-content: center;
+  gap:40px;
+  margin:60px 0;
+}
+.cat-box{
+  background: #f6f6f6;
+  padding: 20px 40px;
+  border: 20px;
+  text-align: center;
+  transition:0.3s;
+}
+.cat-box h3{
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.cat-box a{
+  color:#29a19c;
+  text-decoration: none;
+  font-weight: 600;
+}
+        .carousel-item img {
+            width: 200%;  /* Make the image responsive */
+            height: 250px;  /* Set a fixed height for the carousel */
+            object-fit: cover; /* Maintain aspect ratio and crop if necessary */
+        }
+        .carousel {
+            max-width: 700px;  /* Limit the carousel's width */
+            margin: 0 auto;    /* Center the carousel horizontally */
+        }
+    /* General footer styles */
+footer {
+  background-color: #333;
+  color: white;
+  padding: 30px 0;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-section {
+  width: 20%;
+  margin: 20px 0;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-section ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 10px 0;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+/* Social Media & Newsletter */
+.newsletter {
+  margin-top: 20px;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 200px;
+  border: none;
+  border-radius: 3px;
+}
+
+.newsletter button {
+  padding: 10px;
+  margin-left: 10px;
+  border: none;
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.newsletter button:hover {
+  background-color: #c0392b;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  background-color: #222;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.footer-bottom ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.footer-bottom ul li {
+  margin: 0 10px;
+}
+
+.footer-bottom ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-bottom ul li a:hover {
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+  }
+}
+p{
+  color:blue;
+}
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and Basic Layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Album Section */
+.album {
+  text-align: center;
+  padding: 20px;
+}
+
+.album-title {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Grid Layout for Album */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsive columns */
+  gap: 16px;
+  padding: 10px;
+}
+
+/* Individual Album Item */
+.album-item {
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.album-item:hover {
+  transform: scale(1.05);
+}
+
+/* Image Styling */
+.album-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Caption Styling */
+.caption {
+  font-size: 1rem;
+  color: #555;
+  padding: 12px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 0 0 8px 8px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .album-title {
+      font-size: 1.5rem;
+  }
+
+  .caption {
+      font-size: 0.9rem;
+  }
+}
